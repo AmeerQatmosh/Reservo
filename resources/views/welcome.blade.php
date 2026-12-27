@@ -446,12 +446,12 @@
     {{-- How it works --}}
     <section
         id="how-it-works"
-        class="relative mt-10 scroll-mt-24 overflow-hidden rounded-2xl border border-indigo-200/40 bg-gradient-to-b from-white via-white to-indigo-50/50 p-6 shadow-[0_20px_40px_-20px_rgba(79,70,229,0.15)] sm:mt-14 sm:rounded-3xl sm:p-8 md:p-10"
+        class="relative mt-10 scroll-mt-24 overflow-hidden rounded-2xl border border-indigo-200/40 bg-linear-to-b from-white via-white to-indigo-50/50 p-6 shadow-[0_20px_40px_-20px_rgba(79,70,229,0.15)] sm:mt-14 sm:rounded-3xl sm:p-8 md:p-10"
         data-reservo-reveal
         aria-labelledby="reservo-how-it-works-heading"
     >
-        <div class="pointer-events-none absolute -right-16 top-0 h-52 w-52 rounded-full bg-indigo-400/[0.09]"></div>
-        <div class="pointer-events-none absolute -left-12 bottom-0 h-44 w-44 rounded-full bg-cyan-400/[0.08]"></div>
+        <div class="pointer-events-none absolute -right-16 top-0 h-52 w-52 rounded-full bg-indigo-400/9"></div>
+        <div class="pointer-events-none absolute -left-12 bottom-0 h-44 w-44 rounded-full bg-cyan-400/8"></div>
         <div class="relative text-center">
             <p class="text-[11px] font-semibold uppercase tracking-[0.26em] text-indigo-600/80">How it works</p>
             <h2 id="reservo-how-it-works-heading" class="mt-3 text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl md:text-[1.65rem] md:leading-tight">
@@ -466,7 +466,7 @@
             <div class="pointer-events-none absolute bottom-8 left-7 top-8 hidden w-px bg-gradient-to-b from-indigo-200 via-violet-200 to-emerald-200 sm:block" aria-hidden="true"></div>
             <article class="relative flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white/95 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-md">
                 <div class="w-full overflow-hidden bg-slate-100">
-                    <img src="{{ asset('images/demo/rooms/space-view.png') }}" alt="Example view of a shared creative workspace" class="block h-auto w-full" loading="lazy">
+                    <img src="{{ asset('images/demo/rooms/webp/space-view.webp') }}" alt="Example view of a shared creative workspace" class="block h-auto w-full" loading="lazy">
                     <p class="border-t border-slate-200/80 bg-white px-4 py-2 text-xs font-medium text-slate-500">Example workspace view</p>
                 </div>
                 <div class="flex flex-col justify-center p-5 sm:p-8">
@@ -480,7 +480,7 @@
             </article>
             <article class="relative flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white/95 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-md">
                 <div class="w-full overflow-hidden bg-slate-100">
-                    <img src="{{ asset('images/demo/rooms/reservation-view.png') }}" alt="Example boardroom ready for a scheduled meeting" class="block h-auto w-full" loading="lazy">
+                    <img src="{{ asset('images/demo/rooms/webp/reservation-view.webp') }}" alt="Example boardroom ready for a scheduled meeting" class="block h-auto w-full" loading="lazy">
                     <p class="border-t border-slate-200/80 bg-white px-4 py-2 text-xs font-medium text-slate-500">Example booking view</p>
                 </div>
                 <div class="flex flex-col justify-center p-5 sm:p-8">
@@ -494,7 +494,7 @@
             </article>
             <article class="relative flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white/95 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-md">
                 <div class="w-full overflow-hidden bg-slate-100">
-                    <img src="{{ asset('images/demo/rooms/reservations-booked.png') }}" alt="Example quiet room available for focused work" class="block h-auto w-full" loading="lazy">
+                    <img src="{{ asset('images/demo/rooms/webp/reservations-booked.webp') }}" alt="Example quiet room available for focused work" class="block h-auto w-full" loading="lazy">
                     <p class="border-t border-slate-200/80 bg-white px-4 py-2 text-xs font-medium text-slate-500">Example confirmation view</p>
                 </div>
                 <div class="flex flex-col justify-center p-5 sm:p-8">
@@ -619,10 +619,7 @@
         data-reservo-reveal
     >
         <div class="flex flex-col">
-            <div class="w-full overflow-hidden bg-slate-100">
-                <img src="{{ asset('images/demo/rooms/about.png') }}" alt="Bright shared meeting room with a long conference table" class="block h-auto w-full" loading="lazy">
-                <p class="border-t border-slate-200/80 bg-white px-4 py-2 text-xs font-medium text-slate-500">Spaces made easier to share</p>
-            </div>
+
             <div class="flex flex-col justify-center p-6 sm:p-10">
                 <p class="text-[11px] font-semibold uppercase tracking-[0.26em] text-indigo-600/80">About Reservo</p>
                 <h2 id="reservo-about-heading" class="mt-3 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -637,6 +634,10 @@
                         <x-lucide name="arrow-right" class="h-4 w-4" />
                     </a>
                 @endunless
+            </div>
+                        <div class="w-full overflow-hidden bg-slate-100">
+                <img src="{{ asset('images/demo/rooms/webp/about.webp') }}" alt="Bright shared meeting room with a long conference table" class="block h-auto w-full" loading="lazy">
+                <p class="border-t border-slate-200/80 bg-white px-4 py-2 text-xs font-medium text-slate-500">Spaces made easier to share</p>
             </div>
         </div>
     </section>
